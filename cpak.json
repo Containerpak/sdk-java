@@ -4,7 +4,7 @@
   "name": "Java SDK",
   "description": "OpenJDK compiler, runtime and development tools.",
   "version": "25.0.3",
-  "image": "ghcr.io/containerpak/sdk-java@sha256:e719a815153505a5d47dba27229b868fe99c1151b838e9aff43193f7618684c3",
+  "image": "ghcr.io/containerpak/sdk-java@sha256:65fbb99fe41714f11d51d44e7b5edb8484b747f4fd9480a5bbb61f65169774bb",
   "binaries": [
     "/usr/bin/java",
     "/usr/bin/javac",
